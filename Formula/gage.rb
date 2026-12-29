@@ -1,19 +1,19 @@
 class Gage < Formula
   desc "gage command-line tool: git-backed, age-encrypted secrets and notes (installs the `gage` binary; not a library)"
   homepage "https://github.com/distillerylabs/gage-rs"
-  version "0.5.1"
+  version "0.5.2"
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/distillerylabs/gage-rs/releases/download/v0.5.1/gage-cli-aarch64-apple-darwin.tar.xz"
-    sha256 "ab53e062c78b0cde550b2ff3d3a43264961ce7224acc1965a54cc11582b4c59e"
+    url "https://github.com/distillerylabs/gage-rs/releases/download/v0.5.2/gage-cli-aarch64-apple-darwin.tar.xz"
+    sha256 "f456ecd19cc615fa181eaff4da7f61e4da9d70e173fe2505a4dfa51239ead55c"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/distillerylabs/gage-rs/releases/download/v0.5.1/gage-cli-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "ae1c6b0e8bf1d73c8a723b566a62d2d2b36880a8f8f5e740d00cd71337bb325a"
+      url "https://github.com/distillerylabs/gage-rs/releases/download/v0.5.2/gage-cli-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "6c7d43fff950a68886382fd5858b870a7240c955a5caa0955888c4529ec864c5"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/distillerylabs/gage-rs/releases/download/v0.5.1/gage-cli-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "53651c6651edde011bc6c94b7c8da1220063ed5809558f68e96a6ede80ce8b9f"
+      url "https://github.com/distillerylabs/gage-rs/releases/download/v0.5.2/gage-cli-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "a90d52fdb83da4a3b113adff35144964927d9b075b4ebbb0b8ba759dce8b48b5"
     end
   end
   license "Apache-2.0"
